@@ -1,6 +1,6 @@
 # Breast Cancer Classification using ANN
 
-![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Python](https://img.shields.io/badge/Python-3.13.5-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-DeepLearning-orange)
 ![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
 
